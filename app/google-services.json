@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "951654215961",
+    "project_id": "chatapp-aea1e",
+    "storage_bucket": "chatapp-aea1e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:951654215961:android:a68706ff78754593361588",
+        "android_client_info": {
+          "package_name": "com.example.chatappk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSJq7yVYvNIqxNhFVuZFAy1FbjRaEG22s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:951654215961:android:216241f1c6feb346361588",
+        "android_client_info": {
+          "package_name": "com.example.jetpackcomposechatapplication.main"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSJq7yVYvNIqxNhFVuZFAy1FbjRaEG22s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
